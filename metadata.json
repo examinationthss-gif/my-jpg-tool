@@ -1,0 +1,6 @@
+{
+  "name": "My JPG Tool",
+  "description": "Benchmark-grade, 100% browser-based JPG image tools. Fast, secure, and free JPG converter, compressor, resizer, crop, watermark, and editing tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
